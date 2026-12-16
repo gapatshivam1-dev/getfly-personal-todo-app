@@ -106,3 +106,17 @@ Open http://localhost:5173 in your browser.
 - Assignment: Internship Development Assignment 1
 - Project: Personal To-Do App
 - Date: December 2026
+
+## Screenshots
+
+### Screenshot 1
+![Application Screenshot 1](screenshots/screenshot-1.png)
+
+### Screenshot 2
+![Application Screenshot 2](screenshots/screenshot-2.png)
+
+### Screenshot 3
+![Application Screenshot 3](screenshots/screenshot-3.png)
+
+### Screenshot 4
+![Application Screenshot 4](screenshots/screenshot-4.png)
